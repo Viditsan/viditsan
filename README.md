@@ -40,18 +40,18 @@ I'm a **Full-Stack Engineer** at **N.R.G. Consultancy**. I'm the lead contributo
 ## Production Highlights
 
 ```text
-ANANTHAM ERP  ·  multi-tenant SaaS  ·  Spring Boot 3 + React 19 + PostgreSQL
+ANANTHAM ERP · multi-tenant SaaS · Spring Boot 3 · React 19 · PostgreSQL
 
-  Client ──► JWT (tenant · role · plan) ──► Tenant router ──► schema_<tenant>
-                                               │
-           Super Admin console ◄── billing · usage snapshots · invoices · audit logs
+  Client ─► JWT (tenant·role·plan) ─► Tenant router ─► schema_<tenant>
+                                         │
+     Super Admin ◄── billing · usage snapshots · invoices · audit logs
 
-  ✔ Tenant provisioning     automated schema creation + startup migrations for every tenant
-  ✔ Payments & plans        Razorpay checkout, plan upgrades, usage-based invoicing
-  ✔ Super Admin             tenant lifecycle, MRR & plan analytics, cross-tenant support desk
-  ✔ Manufacturing core      BOM explosion, routing, work orders, dispatch with COA generation
-  ✔ Governance              change management, revision history and audit trails per module
-  ✔ Real-time & scheduled   SSE notifications, scheduled KPI reports by PDF + email
+  ✔ Provisioning    automated schema creation + per-tenant migrations
+  ✔ Payments        Razorpay checkout, plan upgrades, usage invoicing
+  ✔ Super Admin     tenant lifecycle, MRR analytics, support desk
+  ✔ Manufacturing   BOM explosion, routing, work orders, dispatch
+  ✔ Governance      change control, revision history, audit trails
+  ✔ Automation      SSE notifications, scheduled KPI reports (PDF)
 ```
 
 ---
@@ -129,16 +129,8 @@ ANANTHAM ERP  ·  multi-tenant SaaS  ·  Spring Boot 3 + React 19 + PostgreSQL
 ## GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Viditsan&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=0ea5e9&icon_color=0ea5e9&text_color=9ca3af&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viditsan&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=0ea5e9&text_color=9ca3af" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Viditsan&theme=transparent&hide_border=true&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9&sideLabels=9ca3af&dates=6b7280&stroke=374151" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Viditsan&bg_color=00000000&color=9ca3af&line=0ea5e9&point=ffffff&area=true&area_color=0ea5e9&hide_border=true" alt="Contribution graph"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Viditsan&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=0ea5e9&icon_color=0ea5e9&text_color=9ca3af&rank_icon=github" alt="GitHub stats"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=Viditsan&theme=transparent&hide_border=true&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9&sideLabels=9ca3af&dates=6b7280&stroke=374151" alt="GitHub streak"/>
 </p>
 
 ---

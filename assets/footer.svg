@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Let's build something reliable. Open to SaaS, enterprise platform and applied-AI work."><title>Let's build something reliable. Open to SaaS, enterprise platform and applied-AI work.</title><style>
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace} .sans{font-family:'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.fade{animation:fade .6s ease backwards}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.fade,.rise{animation:none}}
+</style><defs><linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="#f5a524" stop-opacity="0"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#f5a524" stop-opacity="0"/></linearGradient></defs><rect x="200" y="10" width="800" height="2" fill="url(#fl)"/><text x="600" y="72" text-anchor="middle" class="sans" font-size="26" font-weight="600" fill="#e6edf6">Let’s build something reliable.</text><text x="600" y="108" text-anchor="middle" class="sans" font-size="16" fill="#8a97ad">Open to SaaS, enterprise platform and applied-AI work.</text><text x="600" y="150" text-anchor="middle" class="mono" font-size="13" fill="#33415e">$ exit 0</text></svg>

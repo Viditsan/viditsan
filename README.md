@@ -27,11 +27,11 @@ I'm a full-stack engineer at **N.R.G. Consultancy** and the lead contributor to 
 <p align="center">
   <a href="https://ananthamerp.nrgconsultancy.in"><img src="./assets/card-erp.svg" width="49%" alt="ANANTHAM ERP — multi-tenant ERP SaaS, lead contributor"/></a>
   <img src="./assets/card-medisurgica.svg" width="49%" alt="Medisurgica — B2B marketplace for medical and surgical products, built with Django and React"/>
-  <a href="https://github.com/Viditsan/job-portal-ai"><img src="./assets/card-jobportal.svg" width="49%" alt="Job Portal AI — AI resume scoring and semantic job matching"/></a>
-  <img src="./assets/card-nayasetu.svg" width="49%" alt="Anantham NayaSetu — LegalTech platform for advocates in India, in development"/>
+  <a href="https://github.com/Viditsan/job-portal-ai"><img src="./assets/card-03-jobportal.svg" width="49%" alt="Job Portal AI — AI resume scoring and semantic job matching"/></a>
+  <img src="./assets/card-04-nayasetu.svg" width="49%" alt="Anantham NayaSetu — LegalTech platform for advocates in India, in development"/>
 </p>
 
-<a href="https://github.com/Viditsan/viditsan/tree/main/rest"><img src="./assets/card-chatbot.svg" width="100%" alt="Restaurant Chatbot (2023) — Rasa conversational ordering assistant"/></a>
+<a href="https://github.com/Viditsan/viditsan/tree/main/rest"><img src="./assets/strip-05-chatbot.svg" width="100%" alt="Restaurant Chatbot (2023) — Rasa conversational ordering assistant"/></a>
 
 <br/>
 
